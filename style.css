@@ -38,3 +38,15 @@ header nav a{font-weight:700;white-space:nowrap}
 
 /* Menu dịch vụ */
 .service-menu{position:relative;align-self:center;font-weight:700;color:#173e48}.service-menu summary{list-style:none;cursor:pointer;white-space:nowrap}.service-menu summary::-webkit-details-marker{display:none}.service-menu summary:focus-visible{outline:2px solid #173e48;outline-offset:5px}.service-dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:235px;padding:8px;background:#fff;border-radius:10px;box-shadow:0 12px 32px #173e4833;border:1px solid #d5e5e3}.service-dropdown a{display:block;padding:10px 14px;font-size:15px;border-radius:6px}.service-dropdown a:hover,.service-dropdown a:focus{background:#e5f1ef}.service-card{padding:26px}.service-card a{font-weight:700;color:#2d586b}.service-section:nth-of-type(even){background:#e9f1ed}@media(max-width:800px){.service-menu{align-self:stretch}.service-menu summary{padding:5px 0}.service-dropdown{position:static;min-width:0;margin-top:6px;box-shadow:none}header nav.open{max-height:65vh;overflow:auto}}
+
+/* V1.7: menu dịch vụ dọc, đồng bộ chữ với menu chính */
+header #nav .service-menu{position:relative;align-self:center;color:#173e48;}
+header #nav .service-menu > summary{display:flex;align-items:center;gap:7px;font:inherit;font-weight:700;list-style:none;cursor:pointer;white-space:nowrap;}
+header #nav .service-menu > summary::marker{content:"";}
+header #nav .service-menu > summary::-webkit-details-marker{display:none;}
+header #nav .service-menu:not([open]) > .service-dropdown{display:none;}
+header #nav .service-menu[open] > .service-dropdown{display:flex;flex-direction:column;align-items:stretch;gap:2px;position:absolute;top:calc(100% + 8px);left:0;min-width:235px;padding:8px;background:#fff;border:1px solid #d5e5e3;border-radius:10px;box-shadow:0 12px 32px #173e4833;z-index:30;}
+header #nav .service-dropdown > a{display:block;width:100%;padding:11px 14px;font-size:15px;font-weight:600;line-height:1.5;border-radius:6px;text-decoration:none;}
+header #nav .service-dropdown > a:hover,header #nav .service-dropdown > a:focus-visible{background:#e5f1ef;color:#173e48;}
+header #nav .service-menu[open] > summary span{transform:rotate(180deg);}
+@media(max-width:800px){header #nav .service-menu{align-self:stretch;}header #nav .service-menu > summary{padding:5px 0;}header #nav .service-menu[open] > .service-dropdown{position:static;min-width:0;width:100%;margin-top:6px;box-shadow:none;}}
