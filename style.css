@@ -35,3 +35,6 @@ header nav a{font-weight:700;white-space:nowrap}
 @media(min-width:801px) and (max-width:1100px){header .top{display:none}}
 @media(max-width:950px){.site-search{flex:0 0 auto;min-width:0}}
 @media(max-width:800px){.about-section{grid-template-columns:1fr;gap:24px}}
+
+/* Menu dịch vụ */
+.service-menu{position:relative;align-self:center;font-weight:700;color:#173e48}.service-menu summary{list-style:none;cursor:pointer;white-space:nowrap}.service-menu summary::-webkit-details-marker{display:none}.service-menu summary:focus-visible{outline:2px solid #173e48;outline-offset:5px}.service-dropdown{position:absolute;top:calc(100% + 12px);left:0;min-width:235px;padding:8px;background:#fff;border-radius:10px;box-shadow:0 12px 32px #173e4833;border:1px solid #d5e5e3}.service-dropdown a{display:block;padding:10px 14px;font-size:15px;border-radius:6px}.service-dropdown a:hover,.service-dropdown a:focus{background:#e5f1ef}.service-card{padding:26px}.service-card a{font-weight:700;color:#2d586b}.service-section:nth-of-type(even){background:#e9f1ed}@media(max-width:800px){.service-menu{align-self:stretch}.service-menu summary{padding:5px 0}.service-dropdown{position:static;min-width:0;margin-top:6px;box-shadow:none}header nav.open{max-height:65vh;overflow:auto}}
